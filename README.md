@@ -1,7 +1,7 @@
 # Contrôle PHP B1 — le jeu des allumettes
 
 Dépôt de départ du contrôle surveillé du module **PHP backend (B1)** de Coda. Le sujet complet est
-sur le site du module : <https://school.adriengras.fr/docs/coda/b1/php/evaluation/controle>.
+sur le site du module : [https://school.adriengras.fr/docs/coda/b1/php/evaluation/controle](https://school.adriengras.fr/docs/coda/b1/php/evaluation/controle).
 
 ## Démarrer
 
@@ -12,8 +12,7 @@ sur le site du module : <https://school.adriengras.fr/docs/coda/b1/php/evaluatio
    ```bash
    docker compose up -d --build
    ```
-
-3. Ouvrez <https://localhost> dans votre navigateur (le certificat est auto-signé : acceptez
+3. Ouvrez [https://localhost](https://localhost) dans votre navigateur (le certificat est auto-signé : acceptez
    l'avertissement). Une page vide intitulée « Le jeu des allumettes » doit s'afficher.
 
 Tout votre travail se fait dans `app/index.php`. La classe `HTMLPage` du cours est fournie dans
