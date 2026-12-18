@@ -24,14 +24,23 @@ for($nb_allumettes = 1; $nb_allumettes < 22; $nb_allumettes++) {
 }
 
 //demander au joueur le nombre d'alumette qu'il souhaite enlever
-$message = '';
-$remaning = 21;
 
 if($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $take = filter_input(INPUT_POST, 'take', FILTER_VALIDATE_INT);
+    $choix = filter_input(INPUT_POST, 'choix', FILTER_VALIDATE_INT);
     $postRemaining = filter_input(INPUT_POST, 'postRemaining', FILTER_VALIDATE_INT);
 
-    if($take === 0 || $take === false)
+    if($choix === null || $choix === false || $choix < 1 || $choix > 3 || $choix > $nb_allumettes) {
+        echo "choix invalide";
+    } 
+    elseif ($postRemaining === null || $postRemaining === false) {
+        echo "choix invalide";
+    }
+    else {
+        $allumettes = $postRemaining - $choix;
+
+        $message = "vous avez retire $allumettes nb allumettes";
+    }
+
 }   
 
 
