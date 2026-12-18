@@ -24,6 +24,16 @@ for($nb_allumettes = 1; $nb_allumettes < 22; $nb_allumettes++) {
 }
 
 //demander au joueur le nombre d'alumette qu'il souhaite enlever
+$message = '';
+$remaning = 21;
+
+if($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $take = filter_input(INPUT_POST, 'take', FILTER_VALIDATE_INT);
+    $postRemaining = filter_input(INPUT_POST, 'postRemaining', FILTER_VALIDATE_INT);
+
+    if($take === 0 || $take === false)
+}   
+
 
 
 
